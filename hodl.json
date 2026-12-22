@@ -1,26 +1,26 @@
 {
-  "portfolioTotal": 3318.4066625456862,
+  "portfolioTotal": 3308.4179159118166,
   "assets": [
     {
       "symbol": "ETH",
       "network": "Mainnet",
       "balance": 0.5678515898935198,
-      "price": 1484.48,
-      "totalValue": 842.9643281651323
+      "price": 1478.68,
+      "totalValue": 839.6707889437499
     },
     {
       "symbol": "WBTC",
       "network": "Mainnet",
       "balance": 0.04190241,
-      "price": 45014.36,
-      "totalValue": 1886.2101686076
+      "price": 44858,
+      "totalValue": 1879.65830778
     },
     {
       "symbol": "BNB",
       "network": "BSC",
       "balance": 1.3396877092248647,
-      "price": 439.828,
-      "totalValue": 589.2321657729537
+      "price": 439.721,
+      "totalValue": 589.0888191880667
     }
   ],
   "zeroStreaks": {
@@ -28,5 +28,5 @@
     "WBTC::MAINNET": 0,
     "BNB::BSC": 0
   },
-  "updated": "2026-12-22T01:01:17.518Z"
+  "updated": "2026-12-22T01:04:49.358Z"
 }
