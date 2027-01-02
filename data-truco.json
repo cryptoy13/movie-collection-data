@@ -15,7 +15,7 @@
     {
       "nombre": "Mario",
       "ganados": 0,
-      "perdidos": 0,
+      "perdidos": 1,
       "flores": 0
     },
     {
@@ -56,6 +56,13 @@
     }
   ],
   "log": [
+    {
+      "fecha": "2027-01-02T02:16:24.334Z",
+      "participante": "Mario",
+      "campo": "perdidos",
+      "delta": 1,
+      "valor": 1
+    },
     {
       "fecha": "2027-01-02T02:11:18.120Z",
       "participante": "Claudio",
