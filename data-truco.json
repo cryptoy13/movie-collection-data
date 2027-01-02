@@ -32,7 +32,7 @@
     },
     {
       "nombre": "Sebastian",
-      "ganados": 0,
+      "ganados": 1,
       "perdidos": 0,
       "flores": 0
     },
@@ -56,6 +56,13 @@
     }
   ],
   "log": [
+    {
+      "fecha": "2027-01-02T13:30:36.807Z",
+      "participante": "Sebastian",
+      "campo": "ganados",
+      "delta": 1,
+      "valor": 1
+    },
     {
       "fecha": "2027-01-02T13:30:35.247Z",
       "participante": "Mario",
