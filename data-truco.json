@@ -1,15 +1,67 @@
-
 {
   "participantes": [
-    { "nombre": "Esteban", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "German", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "Mario", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "Claudio", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "Marcelo", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "Sebastian", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "Gabriel", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "Tony", "ganados": 0, "perdidos": 0, "flores": 0 },
-    { "nombre": "Tony2", "ganados": 0, "perdidos": 0, "flores": 0 }
+    {
+      "nombre": "Esteban",
+      "ganados": 1,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "German",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "Mario",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "Claudio",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "Marcelo",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "Sebastian",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "Gabriel",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "Tony",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    },
+    {
+      "nombre": "Tony2",
+      "ganados": 0,
+      "perdidos": 0,
+      "flores": 0
+    }
   ],
-  "log": []
+  "log": [
+    {
+      "fecha": "2027-01-02T01:47:30.131Z",
+      "participante": "Esteban",
+      "campo": "ganados",
+      "delta": 1,
+      "valor": 1
+    }
+  ]
 }
