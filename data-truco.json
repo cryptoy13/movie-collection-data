@@ -2,7 +2,7 @@
   "participantes": [
     {
       "nombre": "Esteban",
-      "ganados": 2,
+      "ganados": 3,
       "perdidos": 0,
       "flores": 0
     },
@@ -56,6 +56,13 @@
     }
   ],
   "log": [
+    {
+      "fecha": "2027-01-02T15:06:53.613Z",
+      "participante": "Esteban",
+      "campo": "ganados",
+      "delta": 1,
+      "valor": 3
+    },
     {
       "fecha": "2027-01-02T15:06:17.112Z",
       "participante": "Esteban",
